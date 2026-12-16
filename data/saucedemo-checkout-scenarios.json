@@ -1,7 +1,10 @@
 [
   {
     "scenario": "checkout exitoso con dos productos",
-    "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+    "products": [
+      "Sauce Labs Backpack",
+      "Sauce Labs Bike Light"
+    ],
     "customer": {
       "firstName": "Test",
       "lastName": "User",
@@ -11,6 +14,28 @@
       "subtotal": "Item total: $39.98",
       "tax": "Tax: $3.20",
       "total": "Total: $43.18",
+      "confirmation": "Thank you for your order!"
+    }
+  },
+
+  {
+    "scenario": "checkout exitoso con cuatro productos",
+    "products": [
+      "Sauce Labs Bike Light",
+      "Sauce Labs Bolt T-Shirt",
+      "Sauce Labs Fleece Jacket",
+      "Sauce Labs Onesie"
+
+    ],
+    "customer": {
+      "firstName": "Jane",
+      "lastName": "Doe",
+      "postalCode": "54321"
+    },
+    "expected": {
+      "subtotal": "Item total: $83.96",
+      "tax": "Tax: $6.72",
+      "total": "Total: $90.68",
       "confirmation": "Thank you for your order!"
     }
   }
