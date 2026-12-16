@@ -3,6 +3,11 @@
 Suite automatizada sobre [saucedemo.com](https://www.saucedemo.com/) que cubre
 login, inventario, carrito, checkout y enlaces a redes sociales.
 
+## Demo y reporte de ejecución
+
+El [reporte de ejecución](reporte-ejecucion/README.md) explica paso a paso qué se
+prueba, cómo y por qué, con capturas y resultados.
+
 ## Requisitos e instalación
 
 ```bash
