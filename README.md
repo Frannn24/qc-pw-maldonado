@@ -5,6 +5,11 @@ login, inventario, carrito, checkout y enlaces a redes sociales.
 
 ## Requisitos e instalación
 
+```bash
+git clone https://github.com/Frannn24/qc-pw-maldonado.git
+cd qc-pw-maldonado
+```
+
 Necesita Node.js LTS.
 
 ```bash
